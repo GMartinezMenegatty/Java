@@ -2,6 +2,13 @@
  * Clase que maneja el juego principal
  */
 public class Juego {
+    /**
+     *
+     */
+
+    public Juego(){
+        inicializar_naves();
+    }
 
     /**
      * Crea e inicializa todas las naves del juego.
