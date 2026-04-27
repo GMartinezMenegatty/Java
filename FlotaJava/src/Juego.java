@@ -17,5 +17,6 @@ public class Juego {
      */
     public void inicializar_naves() {
         System.out.println("Inicializando naves");
+        Tablero miTablero = new Tablero();
     }
 }
